@@ -21,7 +21,7 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest]
-        python-version: ["3.9", "3.10", "3.11", "3.12"]
+        python-version: ["3.10", "3.11", "3.12"]
         include:
           - os: windows-latest
             python-version: "3.11"
@@ -47,7 +47,6 @@ jobs:
         run: python -c "import cryptvault; print('CryptVault', cryptvault.__version__)"
 
       - name: Run tests with coverage
-        continue-on-error: true
         run: pytest tests/ -v -n auto --cov=cryptvault --cov-report=xml --cov-report=term
 
       - name: Upload coverage to Codecov
