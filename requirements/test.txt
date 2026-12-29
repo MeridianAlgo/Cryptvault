@@ -16,7 +16,7 @@ pytest>=9.0.3,<10.0.0
 # Pytest-cov - Coverage plugin for pytest
 # Used for: Code coverage measurement and reporting
 # Version constraint: >=5.0.0 for pytest 9.x compatibility
-pytest-cov>=5.0.0,<7.0.0
+pytest-cov>=5.0.0,<8.0.0
 
 # Pytest-mock - Mocking plugin for pytest
 # Used for: Mocking external dependencies in tests
@@ -39,7 +39,7 @@ pytest-timeout>=2.0.0,<3.0.0
 # Faker - Fake data generator
 # Used for: Generating test data for unit tests
 # Version constraint: >=8.0.0 for comprehensive data types
-faker>=8.0.0,<25.0.0
+faker>=8.0.0,<41.0.0
 
 # Freezegun - Time mocking library
 # Used for: Mocking datetime for time-dependent tests
@@ -67,7 +67,7 @@ requests-mock>=1.9.0,<2.0.0
 # Pytest-benchmark - Benchmarking plugin for pytest
 # Used for: Performance testing and regression detection
 # Version constraint: >=3.4.0 for modern pytest support
-pytest-benchmark>=3.4.0,<5.0.0
+pytest-benchmark>=3.4.0,<6.0.0
 
 # ============================================================================
 # Code Coverage
