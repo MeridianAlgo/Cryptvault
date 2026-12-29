@@ -14,7 +14,7 @@
 # XGBoost - Extreme Gradient Boosting
 # Used for: High-performance gradient boosting
 # Version constraint: >=1.7.0 for modern features
-xgboost>=1.7.0,<3.0.0
+xgboost>=1.7.0,<4.0.0
 
 # LightGBM - Light Gradient Boosting Machine
 # Used for: Fast gradient boosting with lower memory usage
@@ -56,13 +56,13 @@ torch>=1.12.0,<3.0.0
 # Used for: Web-based interactive charts, dashboards
 # Version constraint: >=5.0.0 for modern features
 # Note: Enables browser-based chart interaction
-plotly>=5.0.0,<6.0.0
+plotly>=5.0.0,<8.0.0
 
 # Dash - Web application framework for analytics
 # Used for: Building interactive dashboards
 # Version constraint: >=2.0.0 for modern features
 # Note: Requires plotly, enables web dashboard creation
-dash>=2.0.0,<3.0.0
+dash>=2.0.0,<5.0.0
 
 # ============================================================================
 # Real-time Data Streaming
@@ -75,7 +75,7 @@ dash>=2.0.0,<3.0.0
 # Used for: Real-time data streaming from exchanges
 # Version constraint: >=10.0 for async support
 # Note: Enables live price updates without polling
-websockets>=10.0,<13.0
+websockets>=10.0,<17.0
 
 # ============================================================================
 # Fast Technical Analysis
@@ -115,7 +115,7 @@ sqlalchemy>=1.4.0,<3.0.0
 # Used for: High-performance caching
 # Version constraint: >=4.0.0 for modern features
 # Note: Requires Redis server to be running
-redis>=4.0.0,<6.0.0
+redis>=4.0.0,<9.0.0
 
 # ============================================================================
 # Export Formats

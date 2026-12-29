@@ -27,7 +27,7 @@ scikit-learn>=1.5.0,<2.0.0
 # yfinance - Yahoo Finance data fetcher
 # Used for: Stock and cryptocurrency historical data
 # Version constraint: >=0.2.0 for improved reliability
-yfinance>=0.2.0,<0.3.0
+yfinance>=0.2.0,<1.10.0
 
 # CCXT - Cryptocurrency exchange trading library
 # Used for: Multi-exchange cryptocurrency data

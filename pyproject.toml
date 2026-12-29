@@ -64,7 +64,7 @@ dependencies = [
 "numpy>=1.23.0,<3.0.0",
 "pandas>=1.5.0,<4.0.0",
 "scikit-learn>=1.5.0,<2.0.0",
-"yfinance>=0.2.0,<0.3.0",
+"yfinance>=0.2.0,<1.10.0",
 "ccxt>=4.0.0,<5.0.0",
 "cryptocompare>=0.7.0,<1.0.0",
 "matplotlib>=3.5.0,<4.0.0",
@@ -75,7 +75,7 @@ dependencies = [
 [project.optional-dependencies]
 # Advanced machine learning models
 advanced-ml = [
-"xgboost>=1.7.0,<3.0.0",
+"xgboost>=1.7.0,<4.0.0",
 "lightgbm>=3.3.0,<5.0.0",
 "catboost>=1.1.0,<2.0.0",
 ]
@@ -87,13 +87,13 @@ ml = [
 
 # Advanced visualization (interactive charts)
 viz = [
-"plotly>=5.0.0,<6.0.0",
-"dash>=2.0.0,<3.0.0",
+"plotly>=5.0.0,<8.0.0",
+"dash>=2.0.0,<5.0.0",
 ]
 
 # Real-time data streaming
 streaming = [
-"websockets>=10.0,<13.0",
+"websockets>=10.0,<17.0",
 ]
 
 # Performance optimizations
@@ -104,7 +104,7 @@ fast = [
 # Database support
 db = [
 "sqlalchemy>=1.4.0,<3.0.0",
-"redis>=4.0.0,<6.0.0",
+"redis>=4.0.0,<9.0.0",
 ]
 
 # Export formats
@@ -121,46 +121,46 @@ notify = [
 # Development dependencies
 dev = [
 "pytest>=9.0.3,<10.0.0",
-"pytest-cov>=5.0.0,<7.0.0",
+"pytest-cov>=5.0.0,<8.0.0",
 "pytest-mock>=3.6.0,<4.0.0",
 "ruff>=0.6.0",
-"pylint>=2.12.0,<4.0.0",
-"mypy>=0.800,<1.10.0",
+"pylint>=2.12.0,<5.0.0",
+"mypy>=0.800,<2.6.0",
 "bandit>=1.7.0,<2.0.0",
 "safety>=2.0.0,<4.0.0",
-"sphinx>=4.0.0,<8.0.0",
-"sphinx-rtd-theme>=1.0.0,<3.0.0",
+"sphinx>=4.0.0,<9.0.0",
+"sphinx-rtd-theme>=1.0.0,<4.0.0",
 "ipython>=7.0.0,<9.0.0",
-"pre-commit>=2.15.0,<4.0.0",
+"pre-commit>=2.15.0,<5.0.0",
 ]
 
 # Testing dependencies
 test = [
 "pytest>=9.0.3,<10.0.0",
-"pytest-cov>=5.0.0,<7.0.0",
+"pytest-cov>=5.0.0,<8.0.0",
 "pytest-mock>=3.6.0,<4.0.0",
 "pytest-xdist>=2.0.0,<4.0.0",
 "pytest-timeout>=2.0.0,<3.0.0",
-"faker>=8.0.0,<25.0.0",
+"faker>=8.0.0,<41.0.0",
 "freezegun>=1.0.0,<2.0.0",
 "responses>=0.20.0,<1.0.0",
 "requests-mock>=1.9.0,<2.0.0",
-"pytest-benchmark>=3.4.0,<5.0.0",
+"pytest-benchmark>=3.4.0,<6.0.0",
 "coverage[toml]>=6.0.0,<8.0.0",
 ]
 
 # All optional features
 full = [
-"xgboost>=1.7.0,<3.0.0",
+"xgboost>=1.7.0,<4.0.0",
 "lightgbm>=3.3.0,<5.0.0",
 "catboost>=1.1.0,<2.0.0",
 "torch>=1.12.0,<3.0.0",
-"plotly>=5.0.0,<6.0.0",
-"dash>=2.0.0,<3.0.0",
-"websockets>=10.0,<13.0",
+"plotly>=5.0.0,<8.0.0",
+"dash>=2.0.0,<5.0.0",
+"websockets>=10.0,<17.0",
 "numba>=0.55.0,<1.0.0",
 "sqlalchemy>=1.4.0,<3.0.0",
-"redis>=4.0.0,<6.0.0",
+"redis>=4.0.0,<9.0.0",
 "openpyxl>=3.0.0,<4.0.0",
 "jinja2>=3.0.0,<4.0.0",
 "requests>=2.25.0,<3.0.0",

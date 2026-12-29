@@ -84,12 +84,12 @@ extras_require = {
     ],
     # Advanced visualization (interactive charts)
     "viz": [
-        "plotly>=5.0.0,<6.0.0",
-        "dash>=2.0.0,<3.0.0",
+        "plotly>=5.0.0,<8.0.0",
+        "dash>=2.0.0,<5.0.0",
     ],
     # Real-time data streaming
     "streaming": [
-        "websockets>=10.0,<13.0",
+        "websockets>=10.0,<17.0",
     ],
     # Performance optimizations
     "fast": [
@@ -98,7 +98,7 @@ extras_require = {
     # Database support
     "db": [
         "sqlalchemy>=1.4.0,<3.0.0",
-        "redis>=4.0.0,<6.0.0",
+        "redis>=4.0.0,<9.0.0",
     ],
     # Export formats
     "export": [

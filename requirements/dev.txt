@@ -16,7 +16,7 @@ pytest>=9.0.3,<10.0.0
 # Pytest-cov - Coverage plugin for pytest
 # Used for: Code coverage measurement and reporting
 # Version constraint: >=5.0.0 for pytest 9.x compatibility
-pytest-cov>=5.0.0,<7.0.0
+pytest-cov>=5.0.0,<8.0.0
 
 # Pytest-mock - Mocking plugin for pytest
 # Used for: Mocking external dependencies in tests
@@ -35,7 +35,7 @@ ruff>=0.6.0
 # Pylint - Static code analyzer
 # Used for: Code quality checks, bug detection
 # Version constraint: >=2.12.0 for modern Python support
-pylint>=2.12.0,<4.0.0
+pylint>=2.12.0,<5.0.0
 
 # ============================================================================
 # Type Checking
@@ -44,7 +44,7 @@ pylint>=2.12.0,<4.0.0
 # MyPy - Static type checker
 # Used for: Type hint validation, type safety
 # Version constraint: >=0.800 for Python 3.8+ support
-mypy>=0.800,<1.10.0
+mypy>=0.800,<2.6.0
 
 # ============================================================================
 # Security
@@ -67,11 +67,11 @@ safety>=2.0.0,<4.0.0
 # Sphinx - Documentation generator
 # Used for: API documentation generation
 # Version constraint: >=4.0.0 for modern features
-sphinx>=4.0.0,<8.0.0
+sphinx>=4.0.0,<9.0.0
 
 # Sphinx-rtd-theme - Read the Docs theme for Sphinx
 # Used for: Professional documentation styling
-sphinx-rtd-theme>=1.0.0,<3.0.0
+sphinx-rtd-theme>=1.0.0,<4.0.0
 
 # ============================================================================
 # Development Tools
@@ -85,4 +85,4 @@ ipython>=7.0.0,<9.0.0
 # Pre-commit - Git hook manager
 # Used for: Automated code quality checks before commits
 # Version constraint: >=2.15.0 for modern Git support
-pre-commit>=2.15.0,<4.0.0
+pre-commit>=2.15.0,<5.0.0
